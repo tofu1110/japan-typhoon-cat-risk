@@ -1,0 +1,7 @@
+name: climada_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - climada=6.2
+  - jupyterlab
